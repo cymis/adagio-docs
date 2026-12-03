@@ -11,6 +11,7 @@ export default defineConfig({
       disable404Route: true,
       social: {
         github: 'https://github.com/cymis',
+        youtube: 'https://www.youtube.com/@AdagioRun',
       },
       sidebar: [
         {
