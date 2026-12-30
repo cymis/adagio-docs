@@ -83,3 +83,69 @@ Pipeline download stays disabled until those issues are cleared.
 ## Saving and naming
 
 Use the toolbar to name your pipeline and save your work. Adagio auto-saves while you work, but explicit saves create a versioned checkpoint you can return to.
+
+## Opening a result file
+
+Drop a `.qza` or `.qzv` file on the canvas to see how it was made. This works
+in the web app, signed in or not. Adagio Desktop does not take a dropped result
+file.
+
+Every result file carries its history: the actions that made it, their
+settings, and the results they were given. Adagio reads that history and draws
+it as connected steps, with the recorded settings filled in. A visualization
+(`.qzv`) also opens in the viewer.
+
+Adagio reads the file in your browser. The file is not uploaded.
+
+A notice names the file and says what happened. If something could not be
+drawn, it lists:
+
+- actions that were left out, because the plugins available to you do not have
+  them
+- settings and connections that could not be carried over
+
+Drop one file at a time. When several files are dragged together, only the
+first is read.
+
+### Signed in
+
+The steps are added to the open pipeline where you dropped the file, and the
+canvas stays editable. The steps are saved with the pipeline. The file is not:
+after a refresh the steps are still there and the visualization is gone. Drop
+the file again to view it.
+
+**Visualization** on the notice opens the viewer again for the file you dropped
+last.
+
+When the pipeline cannot be edited, for example on a past run or while a run is
+in progress, no steps are added. A visualization still opens.
+
+### Without an account
+
+In the [editor without an account](/getting-started/accounts/#the-editor-without-an-account),
+a dropped result file makes the pipeline view-only. The notice reads "This
+pipeline is for visualization only. Nothing has been uploaded to Adagio and the
+pipeline will not be saved." You cannot change the canvas, and **Save** and
+**Run** are unavailable.
+
+You can drop more files. Each visualization stays in the viewer's list, and
+steps that two files share are drawn once.
+
+Choose **Make editable** to work on the steps as an ordinary pipeline. This
+removes the visualizations from the page. Adagio does not keep visualization
+files, so drop the file again to view it later.
+
+A refresh returns the editor to the pipeline it held before the first drop.
+
+### In the viewer
+
+- A visualization can offer files to download, such as a table or a figure.
+  Those links save the file through your browser.
+- A visualization that loads files from another website is shown with parts
+  missing. The viewer does not allow those requests and says so above the
+  visualization.
+- If the viewer does not start, try a normal browser window. A private window
+  or strict privacy settings can block it.
+
+To open a visualization that a run produced, see
+[Results](/running/from-ui/#results).

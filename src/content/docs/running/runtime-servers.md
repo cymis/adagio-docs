@@ -130,9 +130,10 @@ owner is responsible for resource use and concurrency.
 
 Pipeline inputs and data artifacts stay on the server. It reports status, logs,
 and output paths, and it sends one kind of file: a visualization (`.qzv`), when
-the person who ran the job opens it in Adagio Desktop. The server sends only a
-visualization saved in that job's own output directory. Adagio passes the file
-to the desktop app and does not keep a copy.
+the person who ran the job opens it in Adagio Desktop or in the web app. The
+server sends only a visualization saved in that job's own output directory.
+Adagio passes the file to the desktop app or the browser that opened it and
+does not keep a copy.
 
 ## Update or reconnect
 

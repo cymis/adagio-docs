@@ -15,6 +15,10 @@ This guide walks through the shortest end-to-end Adagio workflow:
 
 Sign in to your Adagio instance and create a new pipeline.
 
+No account yet? You can build and download a pipeline in the
+[editor without an account](/getting-started/accounts/#the-editor-without-an-account).
+Saving it in Adagio and running it from the UI need an account.
+
 ## 2. Create a new pipeline
 
 The editor has three main areas:
