@@ -85,11 +85,26 @@ The Runtime Server reports output artifact paths to Adagio. For a self-hosted
 server, those paths refer to the server's filesystem. Access them using the
 filesystem and permissions available on that machine.
 
-Visualizations are the exception. Select a visualization output and choose
-**View in app** in Adagio Desktop to open it, whichever Runtime Server ran the
-step. For a self-hosted server, Adagio fetches the file from the server when you
-open it; the server must be connected, and the file must still be where the run
-saved it.
+Visualizations are the exception. You can open one from Adagio in either of
+these ways:
+
+- In the editor, open the **Pipeline** tab and choose **View** beside the
+  visualization under **Outputs**.
+- Select the visualization output on the canvas and choose **View
+  visualization**. On a run's page the button reads **View in app**.
+
+Where a visualization opens depends on which Runtime Server ran the step:
+
+- **A self-hosted Runtime Server**: in Adagio Desktop and in the web app.
+  Adagio fetches the file from the server when you open it; the server must be
+  connected, and the file must still be where the run saved it. A file larger
+  than 256 MB cannot be opened this way.
+- **Adagio Desktop**: in Adagio Desktop only. The file stays on that computer.
+  In the web app the **View** button is disabled and says "Open in Adagio
+  Desktop to view".
+
+To look at a visualization file that is on your own computer, see
+[Opening a result file](/building/canvas/#opening-a-result-file).
 
 ### What a visualization can do
 
