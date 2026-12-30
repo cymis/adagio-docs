@@ -91,6 +91,23 @@ step. For a self-hosted server, Adagio fetches the file from the server when you
 open it; the server must be connected, and the file must still be where the run
 saved it.
 
+### What a visualization can do
+
+A visualization (`.qzv`) is a small web page made by the plugin that produced
+it, not by Adagio. It carries its own code, and that code runs when you open the
+file.
+
+Adagio shows a visualization in a locked frame, kept apart from the editor. Its
+code cannot reach your account, your pipelines, or another visualization. It may
+still be able to contact other parties over the network. A visualization from
+your own run comes from plugins you chose to run. A file someone else sent you
+can let its author know that you opened it. Only open visualizations from
+sources you trust.
+
+Adagio does not keep visualization files. See the
+[privacy policy](https://adagio.run/privacy) for what happens to a file when
+you open it.
+
 ## Reruns and caching
 
 When cache reuse is enabled, eligible steps whose inputs and settings match a
