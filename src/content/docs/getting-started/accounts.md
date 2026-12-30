@@ -52,7 +52,9 @@ or sign-up page returns to the pipeline you left.
 1. Open **Settings → Profile** and choose **Delete account…**. In Adagio
    Desktop the link reads **Open in browser** and opens the page in your
    browser.
-2. Enter your password and type `DELETE`.
+2. Enter your password and type `DELETE`. An account that signs in with
+   Google, Apple or GitHub has no Adagio password and is asked only for
+   `DELETE`.
 3. Choose **Delete my account**.
 
 Adagio signs you out, and the sign-in page says that your account has been
