@@ -85,11 +85,43 @@ The Runtime Server reports output artifact paths to Adagio. For a self-hosted
 server, those paths refer to the server's filesystem. Access them using the
 filesystem and permissions available on that machine.
 
-Visualizations are the exception. Select a visualization output and choose
-**View in app** in Adagio Desktop to open it, whichever Runtime Server ran the
-step. For a self-hosted server, Adagio fetches the file from the server when you
-open it; the server must be connected, and the file must still be where the run
-saved it.
+Visualizations are the exception. You can open one from Adagio in either of
+these ways:
+
+- In the editor, open the **Pipeline** tab and choose **View** beside the
+  visualization under **Outputs**.
+- Select the visualization output on the canvas and choose **View
+  visualization**. On a run's page the button reads **View in app**.
+
+Where a visualization opens depends on which Runtime Server ran the step:
+
+- **A self-hosted Runtime Server**: in Adagio Desktop and in the web app.
+  Adagio fetches the file from the server when you open it; the server must be
+  connected, and the file must still be where the run saved it. A file larger
+  than 256 MB cannot be opened this way.
+- **Adagio Desktop**: in Adagio Desktop only. The file stays on that computer.
+  In the web app the **View** button is disabled and says "Open in Adagio
+  Desktop to view".
+
+To look at a visualization file that is on your own computer, see
+[Opening a result file](/building/canvas/#opening-a-result-file).
+
+### What a visualization can do
+
+A visualization (`.qzv`) is a small web page made by the plugin that produced
+it, not by Adagio. It carries its own code, and that code runs when you open the
+file.
+
+Adagio shows a visualization in a locked frame, kept apart from the editor. Its
+code cannot reach your account, your pipelines, or another visualization. It may
+still be able to contact other parties over the network. A visualization from
+your own run comes from plugins you chose to run. A file someone else sent you
+can let its author know that you opened it. Only open visualizations from
+sources you trust.
+
+Adagio does not keep visualization files. See the
+[privacy policy](https://adagio.run/privacy) for what happens to a file when
+you open it.
 
 ## Reruns and caching
 
